@@ -1,0 +1,4 @@
+prompt,output,timestamp
+what is the fastest speed for a greyhound dog?,"{'query': 'what is the fastest speed for a greyhound dog?', 'result': 'The fastest speed for a greyhound dog is approximately 40-60 miles per hour.', 'source_documents': []}",2024-10-19 19:34:07.141116
+what is the fastest speed for a greyhound dog?,"{'query': 'what is the fastest speed for a greyhound dog?', 'result': 'The fastest speed for a greyhound dog is approximately 40-60 miles per hour.', 'source_documents': []}",2024-10-19 19:34:08.766240
+Why should we not feed chocolates to the dogs?,"{'query': 'Why should we not feed chocolates to the dogs?', 'result': '""Dogs cannot digest chocolate as well as it can cause vomiting or poisoning the dogs, so you should not feed chocolates to your dog.""', 'source_documents': []}",2024-10-19 22:52:26.616571
